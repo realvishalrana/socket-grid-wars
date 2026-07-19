@@ -2,6 +2,11 @@
 
 GridWars is a real-time multiplayer shared grid application. Think of it like a shared canvas or map made up of 2,500 blocks. Anyone who connects to the application can instantly claim blocks and watch as others do the same in real-time.
 
+![GridWars Screenshot](./demo.png)
+
+🎥 **[Watch the Demo Video on YouTube](https://youtu.be/oR5r9YGJ7O8)**
+
+🚀 [Play it Live Here](https://socket-grid-wars.vercel.app)
 ## Features
 
 - **Real-Time Sync:** Powered by WebSockets to ensure that when a block is captured, all users see it instantly.
