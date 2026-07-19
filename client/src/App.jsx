@@ -3,7 +3,8 @@ import { io } from 'socket.io-client';
 import Block from './components/Block';
 import Sidebar from './components/Sidebar';
 
-const socket = io('http://localhost:3001');
+const SOCKET_URL = import.meta.env.VITE_SOCKET_URL || 'http://localhost:3001';
+const socket = io(SOCKET_URL);
 const GRID_SIZE = 50;
 
 function App() {
